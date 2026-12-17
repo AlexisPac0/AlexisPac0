@@ -7,11 +7,6 @@
 - **Sparro**: mobile app that helps gym-goers keep each other motivated (Epitech end-of-studies project, React Native + NestJS)
 - **[UniConnect](https://github.com/AlexisPac0/UniConnect)**: mobile app that brings university life together for students in Croatia (Flutter)
 
-### Experience
-
-- **AI developer intern** @ Vigicorp: 100% local AI assistant in Python (NLP, API, multi-format knowledge base)
-- **Cybersecurity / infrastructure intern** @ Syxperiane: Proxmox lab, Graylog SIEM, OPNsense firewall, Proxmox Backup Server
-
 ### Stack
 
 <p align="left">
