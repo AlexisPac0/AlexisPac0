@@ -1,8 +1,6 @@
 <h1 align="center">Hi, I'm Alexis Pacaud</h1>
 <p align="center">Software engineering student at Epitech (Nantes, class of 2028) · Currently on Erasmus in Varaždin, Croatia</p>
 
-I enjoy taking a project from the idea all the way to production. I mostly work on software and mobile development, with a strong interest in **AI** and **cybersecurity / infrastructure**.
-
 ### What I'm working on
 
 - **[Tracewarden](https://github.com/AlexisPac0/Tracewarden)**: open-source, local-first defense agent for Linux, written in Rust
